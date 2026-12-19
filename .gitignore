@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+build/
+out/
+classes/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Loom
+run/
+runs/
+remappedSrc/
+
+# OS
+.DS_Store
+Thumbs.db

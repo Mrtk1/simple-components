@@ -1,0 +1,21 @@
+{
+	"commands.simplecomponents.unknown_item": "Unknown item: %s",
+	"commands.simplecomponents.unknown_component": "Unknown component: %s",
+	"commands.simplecomponents.repeated_component": "Component %s is specified more than once",
+	"commands.simplecomponents.expected_component": "Expected a component name",
+	"commands.simplecomponents.expected_assignment": "Expected '=' after component %s",
+	"commands.simplecomponents.expected_separator": "Expected ',' or ']'",
+	"commands.simplecomponents.invalid_value": "Invalid value for %s: %s",
+	"commands.simplecomponents.conflict.stack_size_damage": "max_stack_size cannot be greater than 1 on a damageable item (use !max_damage to remove damageability first)",
+	"commands.simplecomponents.damage.not_damageable": "Damage cannot be set on an item that is not damageable",
+	"commands.simplecomponents.damage.too_high": "Damage (%s) must be less than max_damage (%s)",
+	"commands.simplecomponents.snbt.expected_value": "Expected a value",
+	"commands.simplecomponents.snbt.expected_key": "Expected a key",
+	"commands.simplecomponents.snbt.expected_separator": "Expected ':' or '='",
+	"commands.simplecomponents.snbt.expected_end": "Expected ',' or closing bracket",
+	"commands.simplecomponents.snbt.unterminated_string": "Unterminated string",
+	"commands.simplecomponents.snbt.invalid_escape": "Invalid escape sequence in string",
+	"commands.simplecomponents.snbt.invalid_number": "Invalid number: %s",
+	"commands.simplecomponents.snbt.mixed_list": "Lists must contain elements of the same type",
+	"commands.simplecomponents.snbt.invalid_array": "Invalid typed array element"
+}

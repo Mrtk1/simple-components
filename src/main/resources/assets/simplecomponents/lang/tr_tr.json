@@ -1,0 +1,21 @@
+{
+	"commands.simplecomponents.unknown_item": "Bilinmeyen eşya: %s",
+	"commands.simplecomponents.unknown_component": "Bilinmeyen bileşen: %s",
+	"commands.simplecomponents.repeated_component": "%s bileşeni birden fazla kez belirtilmiş",
+	"commands.simplecomponents.expected_component": "Bir bileşen adı bekleniyordu",
+	"commands.simplecomponents.expected_assignment": "%s bileşeninden sonra '=' bekleniyordu",
+	"commands.simplecomponents.expected_separator": "',' veya ']' bekleniyordu",
+	"commands.simplecomponents.invalid_value": "%s için geçersiz değer: %s",
+	"commands.simplecomponents.conflict.stack_size_damage": "Hasar alabilen bir eşyada max_stack_size 1'den büyük olamaz (önce !max_damage ile hasar alabilirliği kaldır)",
+	"commands.simplecomponents.damage.not_damageable": "Hasar alabilir olmayan bir eşyaya hasar (damage) ayarlanamaz",
+	"commands.simplecomponents.damage.too_high": "Hasar (%s) max_damage değerinden (%s) küçük olmalı",
+	"commands.simplecomponents.snbt.expected_value": "Bir değer bekleniyordu",
+	"commands.simplecomponents.snbt.expected_key": "Bir anahtar bekleniyordu",
+	"commands.simplecomponents.snbt.expected_separator": "':' veya '=' bekleniyordu",
+	"commands.simplecomponents.snbt.expected_end": "',' veya kapatma parantezi bekleniyordu",
+	"commands.simplecomponents.snbt.unterminated_string": "Kapatılmamış metin (string)",
+	"commands.simplecomponents.snbt.invalid_escape": "Metin içinde geçersiz kaçış dizisi",
+	"commands.simplecomponents.snbt.invalid_number": "Geçersiz sayı: %s",
+	"commands.simplecomponents.snbt.mixed_list": "Listeler aynı türden elemanlar içermelidir",
+	"commands.simplecomponents.snbt.invalid_array": "Geçersiz tipli dizi elemanı"
+}

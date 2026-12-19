@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "simplecomponents",
+	"version": "${version}",
+	"name": "Simple Components",
+	"description": "Minecraft 26.3 tarzı basit eşya bileşeni sözdizimini (/give @s item[bilesen=deger, ...]) 1.20.1'e geri getirir.",
+	"authors": [
+		"Mrtk1"
+	],
+	"license": "MIT",
+	"icon": "assets/simplecomponents/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.github.mrtk1.simplecomponents.SimpleComponentsMod"
+		]
+	},
+	"mixins": [
+		"simplecomponents.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"fabric-api": "*",
+		"minecraft": "~1.20.1"
+	}
+}
